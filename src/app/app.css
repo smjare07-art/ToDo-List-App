@@ -1,0 +1,187 @@
+/* 🌟 Base */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #f0f4f8);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 50px;
+  transition: background 0.4s ease, color 0.4s ease;
+  color: #212121;
+}
+
+/* 🌙 Dark Mode */
+body.dark-mode {
+  background: linear-gradient(135deg, #121212, #1e1e1e);
+  color: #f5f5f5;
+}
+
+/* 🧭 Container */
+.container {
+  width: 95%;
+  max-width: 750px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  padding: 30px;
+  transition: all 0.3s ease;
+}
+
+body.dark-mode .container {
+  background: #222;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* 🏷️ Title */
+.title {
+  text-align: center;
+  font-weight: 700;
+  font-size: 2rem;
+  background: linear-gradient(45deg, #6a5acd, #00bfa6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 25px;
+}
+
+body.dark-mode .title {
+  background: linear-gradient(45deg, #7c4dff, #00e676);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* 🌗 Theme Toggle */
+.toggle-btn {
+  background: linear-gradient(45deg, #6a5acd, #00bfa6);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.toggle-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+body.dark-mode .toggle-btn {
+  background: linear-gradient(45deg, #7c4dff, #00e676);
+}
+
+/* 📝 Inputs */
+input.form-control {
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  padding: 10px 14px;
+  transition: 0.3s;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+input.form-control:focus {
+  border-color: #6a5acd;
+  box-shadow: 0 0 8px rgba(106, 90, 205, 0.4);
+  outline: none;
+}
+
+body.dark-mode input.form-control {
+  background: #2b2b2b;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+/* ✅ Add Task Button */
+.btn-success {
+  background: linear-gradient(45deg, #00bfa6, #009688);
+  border: none;
+  border-radius: 12px;
+  padding: 10px 18px;
+  font-weight: 500;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.btn-success:hover {
+  transform: scale(1.05);
+  background: linear-gradient(45deg, #009688, #00bfa6);
+}
+
+/* ❌ Delete Button */
+.btn-danger {
+  background: linear-gradient(45deg, #ff5252, #d50000);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-danger:hover {
+  transform: scale(1.05);
+  background: linear-gradient(45deg, #d50000, #b71c1c);
+}
+
+/* 📋 Task Item */
+.task-item {
+  background: #ffffff;
+  border-left: 6px solid #6a5acd;
+  padding: 14px 18px;
+  border-radius: 14px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+  animation: fadeIn 0.4s ease;
+}
+
+.task-item:hover {
+  transform: scale(1.02);
+  background: #f5f7fa;
+}
+
+body.dark-mode .task-item {
+  background: #2b2b2b;
+  border-left: 6px solid #00e676;
+}
+
+.task-item strong {
+  font-size: 1.1rem;
+}
+
+.task-item small {
+  color: #777;
+}
+
+body.dark-mode .task-item small {
+  color: #bbb;
+}
+
+/* ✨ Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+  .container {
+    padding: 20px;
+  }
+  input.form-control {
+    width: 100% !important;
+    margin-bottom: 8px;
+  }
+  .btn-success {
+    width: 100%;
+  }
+}
